@@ -16,7 +16,7 @@ jobs:
       - run: npm test
       - name: Check that the tag matches manifest.json
         run: test "v$(node -p "require('./manifest.json').version")" = "${GITHUB_REF_NAME}"
-      - run: ./scripts/build.sh
+      - run: bash scripts/build.sh
       - run: npm run build:firefox
       - run: npx --yes web-ext@latest lint --source-dir dist-firefox/ext
       - uses: softprops/action-gh-release@v2
