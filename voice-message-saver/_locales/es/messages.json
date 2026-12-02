@@ -1,0 +1,77 @@
+{
+  "appDesc": {
+    "message": "Guarda los mensajes de voz de los chats web de Messenger, Facebook, Instagram y WhatsApp. Código abierto, sin cuentas ni rastreo."
+  },
+  "btnDownload": {
+    "message": "Descargar mensaje de voz"
+  },
+  "btnNotFound": {
+    "message": "Aún no capturado: reproduce el mensaje una vez y vuelve a intentarlo"
+  },
+  "btnFailed": {
+    "message": "Error al descargar"
+  },
+  "menuDownload": {
+    "message": "Descargar mensaje de voz"
+  },
+  "capOn": {
+    "message": "Captura activada"
+  },
+  "capOff": {
+    "message": "Captura desactivada"
+  },
+  "voiceMessages": {
+    "message": "Mensajes de voz"
+  },
+  "panelEmpty": {
+    "message": "Aún no se ha capturado ningún mensaje de voz. Abre un chat y reproduce un mensaje de voz para verlo aquí."
+  },
+  "panelNoChat": {
+    "message": "Abre un chat de Messenger, Facebook, Instagram o WhatsApp en esta pestaña para ver sus mensajes de voz."
+  },
+  "refresh": {
+    "message": "Actualizar"
+  },
+  "downloadAll": {
+    "message": "Descargar todos los nuevos"
+  },
+  "allSaved": {
+    "message": "Todo guardado"
+  },
+  "play": {
+    "message": "Reproducir"
+  },
+  "pause": {
+    "message": "Pausar"
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "saved": {
+    "message": "Guardado"
+  },
+  "openMessenger": {
+    "message": "Abrir Messenger"
+  },
+  "openFacebook": {
+    "message": "Abrir Facebook"
+  },
+  "openInstagram": {
+    "message": "Abrir Instagram"
+  },
+  "rowLabel": {
+    "message": "Mensaje de voz"
+  },
+  "loadError": {
+    "message": "No se pudo cargar este audio"
+  },
+  "openWhatsApp": {
+    "message": "Abrir WhatsApp"
+  },
+  "reloadHint": {
+    "message": "¿Ya tienes el chat abierto? Recarga la página una vez para que la extensión pueda conectarse."
+  },
+  "reloadPage": {
+    "message": "Recargar página"
+  }
+}

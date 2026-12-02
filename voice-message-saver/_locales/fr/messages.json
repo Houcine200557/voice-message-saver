@@ -1,0 +1,77 @@
+{
+  "appDesc": {
+    "message": "Enregistrez les messages vocaux des discussions web Messenger, Facebook, Instagram et WhatsApp. Open source, sans compte, sans suivi."
+  },
+  "btnDownload": {
+    "message": "Télécharger le message vocal"
+  },
+  "btnNotFound": {
+    "message": "Pas encore capturé — lisez le message une fois, puis réessayez"
+  },
+  "btnFailed": {
+    "message": "Échec du téléchargement"
+  },
+  "menuDownload": {
+    "message": "Télécharger le message vocal"
+  },
+  "capOn": {
+    "message": "Capture activée"
+  },
+  "capOff": {
+    "message": "Capture désactivée"
+  },
+  "voiceMessages": {
+    "message": "Messages vocaux"
+  },
+  "panelEmpty": {
+    "message": "Aucun message vocal capturé. Ouvrez une discussion et lisez un message vocal pour le voir ici."
+  },
+  "panelNoChat": {
+    "message": "Ouvrez une discussion Messenger, Facebook, Instagram ou WhatsApp dans cet onglet pour voir ses messages vocaux."
+  },
+  "refresh": {
+    "message": "Actualiser"
+  },
+  "downloadAll": {
+    "message": "Tout télécharger (nouveaux)"
+  },
+  "allSaved": {
+    "message": "Tout est enregistré"
+  },
+  "play": {
+    "message": "Lire"
+  },
+  "pause": {
+    "message": "Pause"
+  },
+  "save": {
+    "message": "Enregistrer"
+  },
+  "saved": {
+    "message": "Enregistré"
+  },
+  "openMessenger": {
+    "message": "Ouvrir Messenger"
+  },
+  "openFacebook": {
+    "message": "Ouvrir Facebook"
+  },
+  "openInstagram": {
+    "message": "Ouvrir Instagram"
+  },
+  "rowLabel": {
+    "message": "Message vocal"
+  },
+  "loadError": {
+    "message": "Impossible de charger cet audio"
+  },
+  "openWhatsApp": {
+    "message": "Ouvrir WhatsApp"
+  },
+  "reloadHint": {
+    "message": "Discussion déjà ouverte ? Rechargez la page une fois pour que l’extension puisse s’y connecter."
+  },
+  "reloadPage": {
+    "message": "Recharger la page"
+  }
+}
