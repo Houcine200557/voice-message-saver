@@ -15,7 +15,7 @@ jobs:
           node-version: 20
       - run: npm install
       - run: npm test
-      - run: ./scripts/build.sh
+      - run: bash scripts/build.sh
       - run: npm run build:firefox
       - run: npx --yes web-ext@latest lint --source-dir dist-firefox/ext
       - uses: actions/upload-artifact@v4
