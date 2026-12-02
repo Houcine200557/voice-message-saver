@@ -1,0 +1,77 @@
+{
+  "appDesc": {
+    "message": "Salva i messaggi vocali delle chat web di Messenger, Facebook, Instagram e WhatsApp. Open source, senza account e senza tracciamento."
+  },
+  "btnDownload": {
+    "message": "Scarica messaggio vocale"
+  },
+  "btnNotFound": {
+    "message": "Non ancora acquisito: riproduci il messaggio una volta e riprova"
+  },
+  "btnFailed": {
+    "message": "Download non riuscito"
+  },
+  "menuDownload": {
+    "message": "Scarica messaggio vocale"
+  },
+  "capOn": {
+    "message": "Acquisizione attiva"
+  },
+  "capOff": {
+    "message": "Acquisizione disattivata"
+  },
+  "voiceMessages": {
+    "message": "Messaggi vocali"
+  },
+  "panelEmpty": {
+    "message": "Nessun messaggio vocale acquisito. Apri una chat e riproduci un messaggio vocale per vederlo qui."
+  },
+  "panelNoChat": {
+    "message": "Apri una chat di Messenger, Facebook, Instagram o WhatsApp in questa scheda per vederne i messaggi vocali."
+  },
+  "refresh": {
+    "message": "Aggiorna"
+  },
+  "downloadAll": {
+    "message": "Scarica tutti i nuovi"
+  },
+  "allSaved": {
+    "message": "Tutto salvato"
+  },
+  "play": {
+    "message": "Riproduci"
+  },
+  "pause": {
+    "message": "Pausa"
+  },
+  "save": {
+    "message": "Salva"
+  },
+  "saved": {
+    "message": "Salvato"
+  },
+  "openMessenger": {
+    "message": "Apri Messenger"
+  },
+  "openFacebook": {
+    "message": "Apri Facebook"
+  },
+  "openInstagram": {
+    "message": "Apri Instagram"
+  },
+  "rowLabel": {
+    "message": "Messaggio vocale"
+  },
+  "loadError": {
+    "message": "Impossibile caricare questo audio"
+  },
+  "openWhatsApp": {
+    "message": "Apri WhatsApp"
+  },
+  "reloadHint": {
+    "message": "Chat già aperta? Ricarica la pagina una volta così l’estensione può collegarsi."
+  },
+  "reloadPage": {
+    "message": "Ricarica pagina"
+  }
+}

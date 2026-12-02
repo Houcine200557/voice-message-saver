@@ -1,0 +1,83 @@
+{
+  "appName": {
+    "message": "Voice Message Saver"
+  },
+  "actionTitle": {
+    "message": "Voice Message Saver"
+  },
+  "appDesc": {
+    "message": "Save voice messages from Messenger, Facebook, Instagram and WhatsApp web chats. Open source, no accounts, no tracking."
+  },
+  "btnDownload": {
+    "message": "Download voice message"
+  },
+  "btnNotFound": {
+    "message": "Not captured yet — play the message once, then try again"
+  },
+  "btnFailed": {
+    "message": "Download failed"
+  },
+  "menuDownload": {
+    "message": "Download voice message"
+  },
+  "capOn": {
+    "message": "Capture on"
+  },
+  "capOff": {
+    "message": "Capture off"
+  },
+  "voiceMessages": {
+    "message": "Voice Messages"
+  },
+  "panelEmpty": {
+    "message": "No voice messages captured yet. Open a chat and play a voice message to see it here."
+  },
+  "panelNoChat": {
+    "message": "Open a Messenger, Facebook, Instagram or WhatsApp chat in this tab to see its voice messages."
+  },
+  "refresh": {
+    "message": "Refresh"
+  },
+  "downloadAll": {
+    "message": "Download all new"
+  },
+  "allSaved": {
+    "message": "Everything is saved"
+  },
+  "play": {
+    "message": "Play"
+  },
+  "pause": {
+    "message": "Pause"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "openMessenger": {
+    "message": "Open Messenger"
+  },
+  "openFacebook": {
+    "message": "Open Facebook"
+  },
+  "openInstagram": {
+    "message": "Open Instagram"
+  },
+  "rowLabel": {
+    "message": "Voice message"
+  },
+  "loadError": {
+    "message": "Couldn't load this audio"
+  },
+  "openWhatsApp": {
+    "message": "Open WhatsApp"
+  },
+  "reloadHint": {
+    "message": "Chat already open? Reload the page once so the extension can attach to it."
+  },
+  "reloadPage": {
+    "message": "Reload page"
+  }
+}

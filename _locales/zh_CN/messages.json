@@ -1,0 +1,77 @@
+{
+  "appDesc": {
+    "message": "保存 Messenger、Facebook、Instagram 和 WhatsApp 网页聊天中的语音消息。开源、无需账号、无跟踪。"
+  },
+  "btnDownload": {
+    "message": "下载语音消息"
+  },
+  "btnNotFound": {
+    "message": "尚未捕获——请先播放一次该消息，然后重试"
+  },
+  "btnFailed": {
+    "message": "下载失败"
+  },
+  "menuDownload": {
+    "message": "下载语音消息"
+  },
+  "capOn": {
+    "message": "捕获已开启"
+  },
+  "capOff": {
+    "message": "捕获已关闭"
+  },
+  "voiceMessages": {
+    "message": "语音消息"
+  },
+  "panelEmpty": {
+    "message": "尚未捕获任何语音消息。打开聊天并播放语音消息，即可在此显示。"
+  },
+  "panelNoChat": {
+    "message": "请在此标签页中打开 Messenger、Facebook、Instagram 或 WhatsApp 聊天，以查看其语音消息。"
+  },
+  "refresh": {
+    "message": "刷新"
+  },
+  "downloadAll": {
+    "message": "下载所有新消息"
+  },
+  "allSaved": {
+    "message": "全部已保存"
+  },
+  "play": {
+    "message": "播放"
+  },
+  "pause": {
+    "message": "暂停"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "saved": {
+    "message": "已保存"
+  },
+  "openMessenger": {
+    "message": "打开 Messenger"
+  },
+  "openFacebook": {
+    "message": "打开 Facebook"
+  },
+  "openInstagram": {
+    "message": "打开 Instagram"
+  },
+  "rowLabel": {
+    "message": "语音消息"
+  },
+  "loadError": {
+    "message": "无法加载此音频"
+  },
+  "openWhatsApp": {
+    "message": "打开 WhatsApp"
+  },
+  "reloadHint": {
+    "message": "聊天已经打开了？请刷新页面一次，以便扩展程序连接到该页面。"
+  },
+  "reloadPage": {
+    "message": "刷新页面"
+  }
+}
