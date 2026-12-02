@@ -1,0 +1,9 @@
+ارفع هذه الملفات الأربعة إلى جذر المستودع، ثم أعد تسمية كل ملف من داخل GitHub
+(افتح الملف > أيقونة القلم > غيّر خانة الاسم > Commit changes):
+
+1-ci.yml            ->  .github/workflows/ci.yml
+2-release.yml       ->  .github/workflows/release.yml
+3-bug_report.yml    ->  .github/ISSUE_TEMPLATE/bug_report.yml
+4-gitignore.txt     ->  .gitignore
+
+عند كتابة / في خانة الاسم يُنشئ GitHub المجلدات تلقائياً.

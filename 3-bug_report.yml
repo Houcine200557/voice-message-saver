@@ -1,0 +1,28 @@
+name: Bug report
+description: A voice message is not captured, a button is missing, or a download fails
+labels: [bug]
+body:
+  - type: dropdown
+    id: site
+    attributes:
+      label: Site
+      options: [Messenger, Facebook, Instagram, WhatsApp Web]
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Extension version and Chrome version
+      placeholder: "1.2.1 / Chrome 130"
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Did the side panel list the message? Did the on-page button appear? Did you play the message first?
+    validations: { required: true }
+  - type: textarea
+    id: dom
+    attributes:
+      label: HTML around the voice message (optional but very helpful)
+      description: Right-click the voice bubble → Inspect → copy the outer HTML of the surrounding element. Remove names, numbers and message text first.
+      render: html

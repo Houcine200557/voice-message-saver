@@ -1,0 +1,25 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install
+      - run: npm test
+      - name: Check that the tag matches manifest.json
+        run: test "v$(node -p "require('./manifest.json').version")" = "${GITHUB_REF_NAME}"
+      - run: ./scripts/build.sh
+      - run: npm run build:firefox
+      - run: npx --yes web-ext@latest lint --source-dir dist-firefox/ext
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.zip
+          generate_release_notes: true
